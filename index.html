@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café & Afeto | Cafeteria Artesanal e Espaço Cultural</title>
+    <!-- Conexão com o arquivo CSS separado -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Link de Acessibilidade Oculto para Navegação por Teclado (Aparece com a tecla TAB) -->
+    <a href="#conteudo-principal" class="pular-conteudo">Pular para o conteúdo principal</a>
+
+    <!-- Topo Semântico e Alinhamento com Flexbox -->
+    <header class="cabecalho">
+        <nav class="navegacao" aria-label="Menu Principal">
+            <div class="logomarca">Café & Afeto</div>
+            <ul class="menu-lista">
+                <li><a href="#cardapio" class="menu-link">Cardápio</a></li>
+                <li><a href="#eventos" class="menu-link">Espaço Cultural</a></li>
+                <li><a href="#sobre" class="menu-link">Nossa História</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Área de Destaque (Hero) com Imagem de Fundo inserida via CSS -->
+    <section class="hero" aria-label="Boas-vindas">
+        <h1 class="hero-titulo">Café artesanal com sabor de aconchego</h1>
+        <p class="hero-subtitulo">Um espaço de encontros, cultura e grãos selecionados no coração da cidade.</p>
+        <a href="#cardapio" class="btn-acao">Ver Cardápio e Pedir Agora</a>
+    </section>
+
+    <!-- Estrutura Principal Flexível (Main + Aside) -->
+    <div class="layout-principal">
+        
+        <main id="conteudo-principal" class="conteudo-principal">
+            
+            <!-- Seção do Cardápio Estruturada com CSS Grid -->
+            <section id="cardapio" class="destaques">
+                <h2 class="secao-titulo">Os Mais Pedidos da Semana</h2>
+                
+                <div class="grid-cardapio">
+                    
+                    <!-- Produto 1: Café Coado -->
+                    <article class="card-produto">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzf08DBnKsqoAJNHQJ6rIY6uam1vk0a6Th6IO_L0nxLg&s=10" 
+                             alt="Café Coado V60 servido em uma xícara de cerâmica clara fumegante." 
+                             width="400" height="250">
+                        <div class="card-info">
+                            <h3 class="produto-titulo">Coado Especial V60</h3>
+                            <p>Grãos de origem única com notas florais e acidez cítrica perfeitamente equilibrada.</p>
+                            <span class="produto-preco">R$ 12,00</span>
+                        </div>
+                    </article>
+
+                    <!-- Produto 2: Cappuccino -->
+                    <article class="card-produto">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFBGMheWnKE4V2CePdXReVhW90uedEIFn-rhhCpOzdXA&s=10" 
+                             alt="Cappuccino cremoso com arte de coração feita no leite sobre a xícara marrom." 
+                             width="400" height="250">
+                        <div class="card-info">
+                            <h3 class="produto-titulo">Cappuccino Afeto</h3>
+                            <p>Expresso encorpado, leite vaporizado cremoso e um leve toque secreto de especiarias.</p>
+                            <span class="produto-preco">R$ 14,50</span>
+                        </div>
+                    </article>
+
+                    <!-- Produto 3: Cold Brew -->
+                    <article class="card-produto">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQG0lZJ7m8lhPeEdN29UHdIMGcK1ERYdY8vOA8fhmdOfg&s=10" 
+                             alt="Copo de vidro alto com café gelado, cubos de gelo visíveis e leite misturado." 
+                             width="400" height="250">
+                        <div class="card-info">
+                            <h3 class="produto-titulo">Cold Brew Vanilla</h3>
+                            <p>Café extraído a frio por 18 horas, infusionado com extrato natural de baunilha.</p>
+                            <span class="produto-preco">R$ 16,00</span>
+                        </div>
+                    </article>
+
+                </div>
+            </section>
+        </main>
+
+        <!-- Conteúdo Lateral (Agenda) -->
+        <aside id="eventos" class="eventos-laterais" aria-label="Agenda Cultural">
+            <h3>Espaço Cultural</h3>
+            <p>Nesta sexta-feira teremos Sarau de Poesia e Música ao Vivo a partir das 19h. Venha prestigiar os artistas locais!</p>
+        </aside>
+    </div>
+
+    <!-- Rodapé Semântico -->
+    <footer class="rodape" id="sobre">
+        <p>&copy; 2026 Café & Afeto. Todos os direitos reservados.</p>
+        <p>Endereço: Rua dos Grãos, 123 - Centro | Telefone: (11) 99999-9999</p>
+    </footer>
+
+</body>
+</html>
